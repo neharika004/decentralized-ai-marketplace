@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+# Optional: transformers and torch if you want real models
+transformers
+torch
